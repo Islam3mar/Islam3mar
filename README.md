@@ -2,25 +2,27 @@
 
 **.NET Back-End Developer** | Fresh Graduate (Physics & Computer Science, Menoufia University) | Open to Back-End roles
 
-I build clean, maintainable and secure back-end systems with **ASP.NET Core**, and I care about understanding the "why" behind every architectural decision. I interned at Pioneers Solutions, where I turned written SRS documents into working systems. I also have about 2 years of freelance full-stack experience (since Oct 2024), building client applications and e-commerce stores with ASP.NET Core.
+I build clean, maintainable, secure and production-ready back-end systems with **ASP.NET Core**, and I care about understanding the "why" behind every architectural decision. I interned at Pioneers Solutions, where I turned written SRS documents into working systems. I also have about 2 years of freelance full-stack experience (since Oct 2024), building client applications and e-commerce stores with ASP.NET Core.
 
 ## 🚀 About Me
 * 🎓 B.Sc. Physics & Computer Science, Menoufia University (Class 2021–2026, GPA 84%, graduation thesis graded A+)
 * 🎒 Route Academy Back-End .NET Diploma (Dec 2025 – Jul 2026): C#, OOP, LINQ, SQL Server, EF Core, MVC & Web APIs, SOLID, and Agile with Azure DevOps
 * 📚 Also completed: Web Development & Intro to Programming/OOP (CaptainDev), AWS Academy Cloud Foundations, and Data Structures & Algorithms
 * 💻 Back-End Developer specializing in **ASP.NET Core**, **Entity Framework Core** and **SQL Server**
-* 🔐 Secure API design with **JWT Authentication** and **ASP.NET Core Identity**, plus **BCrypt** password hashing, **AES** encryption for sensitive data, and custom authorization filters
+* 🧩 Solving real business problems: billing and payments, HR and payroll, and role-based access
+* 🔐 Secure authentication and authorization, and secure API design with **JWT Authentication** and **ASP.NET Core Identity**, plus **BCrypt** password hashing, **AES** encryption for sensitive data, and custom authorization filters
 * 💳 Payments with **Stripe** (Checkout + Webhooks), PDF generation with **QuestPDF**, and email with **MailKit**
 * ⚡ Real-time features with **SignalR**
 * 🏗️ **Clean & Onion Architecture**, SOLID principles, and design patterns (Repository, Unit of Work, Specification)
 * 🧪 API testing with **Postman** and **Swagger**, plus manual testing
-* 🌱 Currently learning **React**
+* 🌱 Currently learning **React** and **Unit Testing with xUnit**
 * 🗣️ Languages: Arabic (native), English (professional working proficiency, B2)
 
 ## 🧭 Experience
-* **Back-End Developer Intern (.NET MVC)**, Pioneers Solutions (Sep 2026)
+* **Back-End Developer Intern (.NET MVC)**, Pioneers Solutions (Sep 2026 – Oct 2026)
   * Built the back-end of an HR system and a billing system (ASP.NET Core MVC) from a written SRS, owning features end to end under code review
   * Prevented payroll data loss on employee deletion by adding soft delete (deactivate/reactivate), keeping records for audits
+  * Secured sensitive employee data and kept payroll records safe for audits
   * Ensured on-time payments with a MailKit `BackgroundService` for due-date/overdue reminders, with catch-up logic after downtime
   * Limited credit risk with per-client credit limits (blocks over-limit bills, warns at 90%) and idempotent Stripe webhooks against double payments
 * **Freelance Full-Stack Developer (Frontend & Backend)**, Remote (Oct 2024 – Present)
@@ -58,9 +60,9 @@ I build clean, maintainable and secure back-end systems with **ASP.NET Core**, a
 
 **Languages:** C# · SQL · T-SQL · JavaScript (ES6) · HTML5 · CSS3
 
-**Backend:** ASP.NET Core (Web API & MVC) · Entity Framework Core · SignalR · JWT · AutoMapper · FluentValidation · Fluent API · Redis · Dependency Injection
+**Backend:** C# (.NET) · .NET Core · LINQ · ASP.NET Core (Web API & MVC) · Entity Framework Core · SignalR · JWT · AutoMapper · FluentValidation · Fluent API · Redis · Dependency Injection
 
-**Integrations:** Stripe (Checkout & Webhooks) · QuestPDF · MailKit · ClosedXML
+**Integrations:** Stripe (Checkout & Webhooks) · QuestPDF · MailKit · ClosedXML · BCrypt
 
 **Database:** SQL Server · SSMS
 
@@ -70,9 +72,9 @@ I build clean, maintainable and secure back-end systems with **ASP.NET Core**, a
 
 **Testing:** API Testing (Postman, Swagger) · Manual Testing
 
-**Concepts:** OOP · Clean/Onion Architecture · Repository · Unit of Work · Specification · RESTful APIs · JWT · Identity · SOLID · LINQ
+**Concepts:** OOP · Clean/Onion Architecture · Repository · Unit of Work · Specification · RESTful APIs · JWT · Identity · SOLID · LINQ · Authentication & Authorization · Dependency Injection
 
-**Currently Learning:** React
+**Currently Learning:** React · Unit Testing with xUnit
 
 ## 📫 Connect With Me
 * 🌐 Portfolio: https://islam3mar.github.io/portfolio/
